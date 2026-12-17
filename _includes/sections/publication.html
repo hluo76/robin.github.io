@@ -73,8 +73,83 @@
     </div>
     <body>
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+
+      <tr onmouseout="lssr_stop()" onmouseover="lssr_start()" bgcolor="#ffffd0">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+
+                <img src='images/ember.png' width="480">
+              </div>
+              <script type="text/javascript">
+                function lssr_start() {
+                  document.getElementById('lssr_image').style.opacity = "1";
+                }
+
+                function lssr_stop() {
+                  document.getElementById('lssr_image').style.opacity = "0";
+                }
+                lssr_stop()
+              </script>
+            </td>
+
+
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2610.27334">
+                <papertitle>TIDES: Test-time Inference Drift Exploitation via Scaling</papertitle>
+              </a>
+              <br>
+              Lin Ha, Chen Zhou, <strong>Haozheng Luo*</strong>, Han Liu, Xiaoyu Zhang, Yan Chen
+              <br>
+              <em>  International Conference on Learning Representations (ICLR) 2027
+              <br>
+              <a href="https://arxiv.org/abs/2610.27334">paper</a> /
+              <a href="https://nwulist.github.io/EMBER.github.io/">page</a>
+              <p></p>
+              <p>
+                 We propose EMBER, a docking-free structural framework for TCR–pMHC binding prediction that eliminates docking-induced placement errors, reduces structural preprocessing complexity from \(O(NM)\) to \(O(N+M)\), and achieves superior predictive performance and robustness across diverse folding tools.
+ 
+              </p>
+            </td>
+          </tr> 
   
-      
+      <tr onmouseout="lssr_stop()" onmouseover="lssr_start()" bgcolor="#ffffd0">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+
+                <img src='images/tides.png' width="480">
+              </div>
+              <script type="text/javascript">
+                function lssr_start() {
+                  document.getElementById('lssr_image').style.opacity = "1";
+                }
+
+                function lssr_stop() {
+                  document.getElementById('lssr_image').style.opacity = "0";
+                }
+                lssr_stop()
+              </script>
+            </td>
+
+
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://openreview.net/forum?id=tXRUpMp7xO">
+                <papertitle>TIDES: Test-time Inference Drift Exploitation via Scaling</papertitle>
+              </a>
+              <br>
+              Haoran Dai, <strong>Haozheng Luo*</strong>, Haotian Zhang, Meng Lin, Yan Chen, Binghui Wang
+              <br>
+              <em>  International Conference on Learning Representations (ICLR) 2027/ ICLR 2026 ES-Reasoning Workshop (Spotlight)
+              <br>
+              <a href="https://openreview.net/forum?id=tXRUpMp7xO">paper</a> /
+              <a href="https://haorandai.com/tides-paper/">page</a>
+              <p></p>
+              <p>
+                 We introduce TIDES, a reasoning attack that uncovers a fundamental failure mode of test-time scaling, where extending reasoning depth degrades rather than improves model accuracy. Through a depth-guided latent tracker that injects bounded intermediate perturbations, we show theoretically and empirically that small trajectory shifts induce persistent inference drift, yielding a 30.3% improvement over prior attacks on state-of-the-art reasoning models.
+ 
+              </p>
+            </td>
+          </tr> 
       <tr onmouseout="lssr_stop()" onmouseover="lssr_start()" bgcolor="#ffffd0">
             <td style="padding:20px;width:25%;vertical-align:middle">
               <div class="one">
@@ -540,43 +615,7 @@ This paper introduces Energy Outcome Reward Model (EORM), a lightweight 55M-para
 
 
   
-    <tr onmouseout="lssr_stop()" onmouseover="lssr_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <div class="one">
-
-                <img src='images/tides.png' width="480">
-              </div>
-              <script type="text/javascript">
-                function lssr_start() {
-                  document.getElementById('lssr_image').style.opacity = "1";
-                }
-
-                function lssr_stop() {
-                  document.getElementById('lssr_image').style.opacity = "0";
-                }
-                lssr_stop()
-              </script>
-            </td>
-
-
-            <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://openreview.net/forum?id=tXRUpMp7xO">
-                <papertitle>TIDES: Test-time Inference Drift Exploitation via Scaling</papertitle>
-              </a>
-              <br>
-              Haoran Dai, <strong>Haozheng Luo*</strong>, Haotian Zhang, Meng Lin, Yan Chen, Binghui Wang
-              <br>
-              <em>  ICLR 2026 ES-Reasoning Workshop (Spotlight)
-              <br>
-              <a href="https://openreview.net/forum?id=tXRUpMp7xO">paper</a> /
-              <a href="https://haorandai.com/tides-paper/">page</a>
-              <p></p>
-              <p>
-                 We introduce TIDES, a reasoning attack that uncovers a fundamental failure mode of test-time scaling, where extending reasoning depth degrades rather than improves model accuracy. Through a depth-guided latent tracker that injects bounded intermediate perturbations, we show theoretically and empirically that small trajectory shifts induce persistent inference drift, yielding a 30.3% improvement over prior attacks on state-of-the-art reasoning models.
- 
-              </p>
-            </td>
-          </tr> 
+    
 
     <tr onmouseout="lssr_stop()" onmouseover="lssr_start()">
             <td style="padding:20px;width:25%;vertical-align:middle">
