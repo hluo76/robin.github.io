@@ -73,7 +73,43 @@
     </div>
     <body>
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <tr onmouseout="lssr_stop()" onmouseover="lssr_start()" bgcolor="#ffffd0">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
 
+                <img src='images/tides.png' width="480">
+              </div>
+              <script type="text/javascript">
+                function lssr_start() {
+                  document.getElementById('lssr_image').style.opacity = "1";
+                }
+
+                function lssr_stop() {
+                  document.getElementById('lssr_image').style.opacity = "0";
+                }
+                lssr_stop()
+              </script>
+            </td>
+
+
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://openreview.net/forum?id=tXRUpMp7xO">
+                <papertitle>TIDES: Test-time Inference Drift Exploitation via Scaling</papertitle>
+              </a>
+              <br>
+              Haoran Dai*, <strong>Haozheng Luo*</strong>, Haotian Zhang, Meng Lin, Yan Chen, Binghui Wang
+              <br>
+              <em>  International Conference on Learning Representations (ICLR) 2027/ ICLR 2026 ES-Reasoning Workshop (Spotlight)
+              <br>
+              <a href="https://openreview.net/forum?id=tXRUpMp7xO">paper</a> /
+              <a href="https://haorandai.com/tides-paper/">page</a>
+              <p></p>
+              <p>
+                 We introduce TIDES, a reasoning attack that uncovers a fundamental failure mode of test-time scaling, where extending reasoning depth degrades rather than improves model accuracy. Through a depth-guided latent tracker that injects bounded intermediate perturbations, we show theoretically and empirically that small trajectory shifts induce persistent inference drift, yielding a 30.3% improvement over prior attacks on state-of-the-art reasoning models.
+ 
+              </p>
+            </td>
+          </tr> 
 
       <tr onmouseout="lssr_stop()" onmouseover="lssr_start()" bgcolor="#ffffd0">
             <td style="padding:20px;width:25%;vertical-align:middle">
@@ -99,9 +135,9 @@
                 <papertitle>TIDES: Test-time Inference Drift Exploitation via Scaling</papertitle>
               </a>
               <br>
-              Lin Ha, Chen Zhou, <strong>Haozheng Luo*</strong>, Han Liu, Xiaoyu Zhang, Yan Chen
+              Lin Ha, Chen Zhou, <strong>Haozheng Luo</strong>, Han Liu, Xiaoyu Zhang, Yan Chen
               <br>
-              <em>  International Conference on Learning Representations (ICLR) 2027
+              <em> International Conference on Learning Representations (ICLR) 2027
               <br>
               <a href="https://arxiv.org/abs/2610.27334">paper</a> /
               <a href="https://nwulist.github.io/EMBER.github.io/">page</a>
@@ -117,7 +153,7 @@
             <td style="padding:20px;width:25%;vertical-align:middle">
               <div class="one">
 
-                <img src='images/tides.png' width="480">
+                <img src='images/memory.png' width="480">
               </div>
               <script type="text/javascript">
                 function lssr_start() {
@@ -133,20 +169,18 @@
 
 
             <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://openreview.net/forum?id=tXRUpMp7xO">
-                <papertitle>TIDES: Test-time Inference Drift Exploitation via Scaling</papertitle>
+              <a href="https://arxiv.org/abs/2607.13591">
+                <papertitle>Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents</papertitle>
               </a>
               <br>
-              Haoran Dai, <strong>Haozheng Luo*</strong>, Haotian Zhang, Meng Lin, Yan Chen, Binghui Wang
+              Eric Hanchen Jiang, Zhi Zhang, Yuchen Wu, Levina Li, Dong Liu, Xiao Liang, Rui Sun, Yubei Li, Edward Sun, <strong>Haozheng Luo</strong>, Zhaolu Kang, Aylin Caliskan, Kai-Wei Chang, Ying Nian Wu
               <br>
-              <em>  International Conference on Learning Representations (ICLR) 2027/ ICLR 2026 ES-Reasoning Workshop (Spotlight)
+              <em>  International Conference on Learning Representations (ICLR) 2027
               <br>
-              <a href="https://openreview.net/forum?id=tXRUpMp7xO">paper</a> /
-              <a href="https://haorandai.com/tides-paper/">page</a>
+              <a href="https://arxiv.org/abs/2607.13591">paper</a> 
               <p></p>
               <p>
-                 We introduce TIDES, a reasoning attack that uncovers a fundamental failure mode of test-time scaling, where extending reasoning depth degrades rather than improves model accuracy. Through a depth-guided latent tracker that injects bounded intermediate perturbations, we show theoretically and empirically that small trajectory shifts induce persistent inference drift, yielding a 30.3% improvement over prior attacks on state-of-the-art reasoning models.
- 
+                We propose MemCon, a backend-agnostic framework that formulates agent memory management as a Markov Decision Process and learns an adaptive online control policy, improving task success by up to 15.2 percentage points while reducing token consumption by 5–20%, without pretraining or additional LLM calls. 
               </p>
             </td>
           </tr> 
